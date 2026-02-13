@@ -29,9 +29,12 @@ En zo maar door!
 
 grote files worden niet mee gecommit en moeten in de gitignore! Bepaalde packages zoals, TextMeshPro en Pathfinding kan wel. Oude asasets die niet meer worden gebruikt kunnen verwijdered worden!  
 
-# Pull Requests
-Als je een Pull Request aanmaakt dan krijg je waarschijnlijk dit "Merge pull request #1 from Naam/feature/feature-naam" de "Naam" na het word "from" kan weg zodat, je dit krijgt "Merge pull request #1from /feature/feature-naam" 
+Als het meer dan 5 script zijn in 1 commit dan moet een klein description erbij!
 
+# Pull Requests
+Als je een Pull Request aanmaakt dan krijg je waarschijnlijk dit "Merge pull request #1 from Naam/feature/feature-naam" de "Naam" na het word "from" kan weg zodat, je dit krijgt "Merge pull request #1 from /feature/feature-naam" 
+
+Der moet een description staat van wat de Pull Request inhoud.  
 
 > [!NOTE] 
 > We maken altijd een Pull Request als we het naar develop of main gaan sturen! 
