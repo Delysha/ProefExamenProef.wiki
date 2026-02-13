@@ -45,11 +45,11 @@ Der moet een description staat van wat de Pull Request inhoud.
 > [!NOTE]
 > Onstaat er een conflict? op basis van wat changes zijn moet je een keuze maken tussen changes incoming, current of both.
 
-> [!WARNING]
+> [!CAUTION]
 > Als je voor current kiest pak je, je eigen changes. Deze gebruik je alleen als je zeker weet dat al de incoming changes irrelevant zijn. Ga dan ook aan je collega's vragen of die changes noodzakelijk zijn.
 
-> [!WARNING]
+> [!CAUTION]
 > Als je voor Incoming kiest pak je de changes van de incoming branch die je naar jouw branch hebt gemerged. Alleen gebruiken als de changes die jij hebt gemaakt die daarmee conflicten zeker van weet dat die onnodige changes waren. 
 
-> [!WARNING] 
+> [!CAUTION] 
 > Als je both kiest kan het zo zijn dat jou of de ander zijn toepassing niet meer werken. stem goed met elkaar dan af en ga pair programme om het probleem zo goed mogelijk optelossen. 
